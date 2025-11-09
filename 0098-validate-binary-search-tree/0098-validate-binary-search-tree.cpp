@@ -12,9 +12,9 @@
 class Solution {
 public:
     bool isValidBST(TreeNode* root) {
-        return checking(root,LONG_MIN,LONG_MAX);
+        return checking(root,INT_MIN,INT_MAX);
     }
-    bool checking(TreeNode* root,long mini,long maxi){
+    bool checking(TreeNode* root,int mini,int maxi){
         if(root==nullptr) return true;
         if((root->val>=maxi)||(root->val<=mini)){
             return false;
