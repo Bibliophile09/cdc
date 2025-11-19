@@ -1,0 +1,38 @@
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */
+class Solution {
+public:
+    bool getallpaths(TreeNode* root,vector<int>&curr,vector<string>&ans){
+        if(!root) return false;
+        curr.push_back(root->val);
+        if(!root->left&&!root->right){
+            string s="";
+            for(int i=0;i<curr.size();i++){
+                s+=to_string(curr[i]);
+                if(i<curr.size()-1) s+="->";
+            }
+            ans.push_back(s);
+            curr.pop_back();
+            return left||right;
+        }
+        bool left= getallpaths(root->left,curr,ans);
+        bool right= getallpaths(root->right,curr,ans);
+        curr.pop_back();
+        return true;
+    }
+    vector<string> binaryTreePaths(TreeNode* root) {
+        vector<int>curr;
+        vector<string>ans;
+        getallpaths(root,curr,ans);
+        return ans;
+    }
+};
