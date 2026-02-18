@@ -1,53 +1,29 @@
 class MinStack {
-    stack<long long> st;
-    long long mini;
+private:
+    vector<vector<int>> st;
 
 public:
     MinStack() {
-      mini = LLONG_MAX;
+        
     }
     
     void push(int val) {
-       if(st.empty()){
-        st.push(val);
-        mini=val;
-       }else{
-        if(val>mini){
-            st.push(val);
-        }else{
-            st.push(2LL * val-mini);
-            mini=val;
+        int min_val = getMin();
+        if (st.empty() || min_val > val) {
+            min_val = val;
         }
-       }
+        st.push_back({val, min_val});        
     }
     
     void pop() {
-        if(st.empty()){
-            return;
-        }
-        long long x = st.top();
-        st.pop();
-        if(x<mini){
-           mini = 2LL * mini - x;
-        }
+        st.pop_back();
     }
     
     int top() {
-       long long x = st.top();
-       if(mini<x) return x;
-       return mini;
+        return st.empty() ? -1 : st.back()[0];
     }
     
     int getMin() {
-      return  mini;  
+        return st.empty() ? -1 : st.back()[1]; 
     }
 };
-
-/**
- * Your MinStack object will be instantiated and called as such:
- * MinStack* obj = new MinStack();
- * obj->push(val);
- * obj->pop();
- * int param_3 = obj->top();
- * int param_4 = obj->getMin();
- */
