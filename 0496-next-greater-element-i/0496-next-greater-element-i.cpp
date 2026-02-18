@@ -1,32 +1,19 @@
-
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        int n=nums1.size();
-        int m=nums2.size();
-        vector<int>answer;
-        for(int i=0; i<n; i++){
-             stack<int>s;
-             bool found=false;
-        for(int j=m-1; j>=0; j--){
-            if(nums1[i]==nums2[j]){
-            found=true;
-            if(s.empty()){
-                answer.push_back(-1);
+        unordered_map<int,int>mp;
+        vector<int>res;
+        stack<int>st;
+        for(int i=0;i<nums2.size();i++){
+            while(!st.empty()&&st.top()<nums2[i]){
+                mp[st.top()]=nums2[i];
+                st.pop();
             }
-            else{
-                answer.push_back(s.top());
-            }
-           break;
-            }
-           if(nums2[j]>nums1[i]){
-             s.push(nums2[j]);
-           }
+            st.push(nums2[i]);
         }
-        if(!found){
-            answer.push_back(-1);
+        for(int i=0;i<nums1.size();i++){
+            res.push_back(mp.count(nums1[i])?mp[nums1[i]]:-1);
         }
-        }
-        return answer;
+        return res;
     }
 };
