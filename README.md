@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/Shubhanjali1/cdc/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Shubhanjali1/cdc/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/Shubhanjali1/cdc/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/Shubhanjali1/cdc/tree/main/0202-happy-number/) | Easy |
@@ -14,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/Shubhanjali1/cdc/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Shubhanjali1/cdc/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/Shubhanjali1/cdc/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Shubhanjali1/cdc/tree/main/0213-house-robber-ii/) | Medium |
@@ -98,4 +100,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/Shubhanjali1/cdc/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->
