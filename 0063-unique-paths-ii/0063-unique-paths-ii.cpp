@@ -22,6 +22,5 @@ public:
             }
         }
         return dp[m-1][n-1];
-        //return ways(m-1,n-1, obstacleGrid);
     }
 };
