@@ -1,18 +1,20 @@
 class Solution {
 public:
     int minimumTotal(vector<vector<int>>& triangle) {
-      int m=triangle.size();
-        vector<vector<int>>dp(m,vector<int>(m+1));
+         int m=triangle.size();
+      vector<int> front(m);
         for(int j=0;j<m;j++){
-            dp[m-1][j]=triangle[m-1][j];
+            front[j]=triangle[m-1][j];
         }
         for(int i=m-2;i>=0;i--){
+            vector<int>curr(m);
             for(int j=i;j>=0;j--){
-                int diag=triangle[i][j]+dp[i+1][j+1];
-                int down=triangle[i][j]+dp[i+1][j];
-                dp[i][j]=min(diag,down);
+                int diag=triangle[i][j]+front[j+1];
+                int down=triangle[i][j]+front[j];
+                curr[j]=min(diag,down);
             }
+            front=curr;
         }
-        return dp[0][0];
+        return front[0];
     }
 };
