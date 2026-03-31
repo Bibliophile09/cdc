@@ -1,16 +1,19 @@
 class Solution {
 public:
-    int ways(int i,int j ,int m ,vector<vector<int>>& triangle, vector<vector<int>>&dp ){
-        
-        if(dp[i][j]!=1e9) return dp[i][j];
-        if(i==m-1)return triangle[m-1][j];
-        int down=triangle[i][j]+ways(i+1,j,m,triangle,dp);
-        int dia=triangle[i][j]+ways(i+1,j+1,m,triangle,dp);
-        return dp[i][j]=min(down,dia);
-    }
     int minimumTotal(vector<vector<int>>& triangle) {
-        int m=triangle.size();
-        vector<vector<int>>dp(m,vector<int>(m+1,1e9));
-        return ways(0,0,m,triangle,dp);
+      int m=triangle.size();
+        vector<vector<int>>dp(m,vector<int>(m+1));
+        for(int j=0;j<m;j++){
+            dp[m-1][j]=triangle[m-1][j];
+        }
+        for(int i=m-2;i>=0;i--){
+            for(int j=i;j>=0;j--){
+                //int diag,down=1e9;
+                int diag=triangle[i][j]+dp[i+1][j+1];
+                int down=triangle[i][j]+dp[i+1][j];
+                dp[i][j]=min(diag,down);
+            }
+        }
+        return dp[0][0];
     }
 };
