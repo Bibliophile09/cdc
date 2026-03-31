@@ -8,7 +8,6 @@ public:
         }
         for(int i=m-2;i>=0;i--){
             for(int j=i;j>=0;j--){
-                //int diag,down=1e9;
                 int diag=triangle[i][j]+dp[i+1][j+1];
                 int down=triangle[i][j]+dp[i+1][j];
                 dp[i][j]=min(diag,down);
