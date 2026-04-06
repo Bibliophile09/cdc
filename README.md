@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0120-triangle](https://github.com/Shubhanjali1/cdc/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/Shubhanjali1/cdc/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Shubhanjali1/cdc/tree/main/0213-house-robber-ii/) | Medium |
+| [0322-coin-change](https://github.com/Shubhanjali1/cdc/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Shubhanjali1/cdc/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/Shubhanjali1/cdc/tree/main/0509-fibonacci-number/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0931-minimum-falling-path-sum/) | Medium |
@@ -68,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Shubhanjali1/cdc/tree/main/0283-move-zeroes/) | Easy |
+| [0322-coin-change](https://github.com/Shubhanjali1/cdc/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Shubhanjali1/cdc/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Shubhanjali1/cdc/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0931-minimum-falling-path-sum/) | Medium |
@@ -143,4 +145,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Shubhanjali1/cdc/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
