@@ -2,20 +2,22 @@ class Solution {
 public:
     int change(int amount, vector<int>& coins) {
         int n=coins.size();
-        vector<vector<unsigned int>> dp(n,
-         vector<unsigned int>(amount + 1, 0));
+        vector<unsigned>prev(amount+1,0),curr(amount+1,0);
         for(int j=0;j<=amount;j++){
-            if(j%coins[0]==0) dp[0][j]=1;
-            else dp[0][j]= 0;
+            if(j%coins[0]==0) prev[j]=1;
+            else prev[j]= 0;
         }
         for(int i=1;i<n;i++){
             for(int j=0;j<=amount;j++){
-                unsigned int not_pick = dp[i-1][j];
-                unsigned int pick = 
-                (j >= coins[i]) ? dp[i][j - coins[i]] : 0;
-                dp[i][j]=pick+not_pick;
+                unsigned int not_pick=prev[j];
+                unsigned int pick=0;
+                if(coins[i]<=j){
+                    pick=curr[j-coins[i]];
+                }
+                curr[j]=pick+not_pick;
             }
+            prev=curr;
         }
-        return dp[n-1][amount];
-    } 
+        return prev[amount];
+    }
 };
