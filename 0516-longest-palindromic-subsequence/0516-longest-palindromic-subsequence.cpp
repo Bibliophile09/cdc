@@ -1,15 +1,17 @@
 class Solution {
 public:
-    int longestCommonSubsequence(string text1,string text2) {
-        int n=text1.length();
-        vector<vector<int>>dp(n+1,vector<int>(n+1,0));
-        for(int i=1;i<=n;i++){
-            for(int j=1;j<=n;j++){
-                if(text1[i-1]==text2[j-1]) dp[i][j]=1+dp[i-1][j-1];
-                else dp[i][j]=max(dp[i][j-1],dp[i-1][j]);
+    int longestCommonSubsequence(string text1, string text2) {
+        int m=text1.length();
+        vector<int>prev(m+1,0),curr(m+1,0);
+        for(int i=0;i<=m;i++) prev[i]=0;
+        for(int i=1;i<=m;i++){
+            for(int j=1;j<=m;j++){
+                if(text1[i-1]==text2[j-1]) curr[j]=1+prev[j-1];
+                else curr[j]=max(curr[j-1],prev[j]);
             }
+            prev=curr;
         }
-        return dp[n][n];
+        return prev[m];
     }
     int longestPalindromeSubseq(string s) {
         string t=s;
