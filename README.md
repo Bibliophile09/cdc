@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0416-partition-equal-subset-sum](https://github.com/Shubhanjali1/cdc/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/Shubhanjali1/cdc/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/Shubhanjali1/cdc/tree/main/0509-fibonacci-number/) | Easy |
+| [0516-longest-palindromic-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0518-coin-change-ii](https://github.com/Shubhanjali1/cdc/tree/main/0518-coin-change-ii/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -53,6 +54,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0076-minimum-window-substring](https://github.com/Shubhanjali1/cdc/tree/main/0076-minimum-window-substring/) | Hard |
 | [0344-reverse-string](https://github.com/Shubhanjali1/cdc/tree/main/0344-reverse-string/) | Easy |
+| [0516-longest-palindromic-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Array
