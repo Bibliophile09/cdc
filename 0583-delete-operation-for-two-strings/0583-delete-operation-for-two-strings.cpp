@@ -1,21 +1,17 @@
 class Solution {
 public:
-    int longestCommonSubsequence(string text1, string text2) {
-        int n=text1.length();
-        int m= text2.length();
-        vector<vector<int>>dp(n+1,vector<int>(m+1,-1));
+    int minDistance(string word1, string word2) {
+        int n=word1.length();
+        int m= word2.length();
         vector<int>prev(m+1,0),curr(m+1,0);
         for(int i=0;i<=m;i++) prev[i]=0;
         for(int i=1;i<=n;i++){
             for(int j=1;j<=m;j++){
-                if(text1[i-1]==text2[j-1]) curr[j]=1+prev[j-1];
+                if(word1[i-1]==word2[j-1]) curr[j]=1+prev[j-1];
                 else curr[j]=max(curr[j-1],prev[j]);
             }
             prev=curr;
         }
-        return prev[m];
-    }
-    int minDistance(string word1, string word2) {
-    return (word1.length()+word2.length())-(2*(longestCommonSubsequence(word1,word2)));
+    return n+m-(2*(prev[m]));
     }
 };
