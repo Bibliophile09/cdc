@@ -1,4 +1,6 @@
-bool isMatch(string s, string p) {
+class Solution {
+public:
+    bool isMatch(string s, string p) {
         int n=s.length();
         int m=p.length();
         vector<vector<bool>>dp(n+1,vector<bool>(m+1,false));
