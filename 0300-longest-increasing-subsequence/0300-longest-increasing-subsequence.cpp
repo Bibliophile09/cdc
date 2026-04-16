@@ -4,7 +4,6 @@ public:
         int n=nums.size();
         vector<int>dp(n,1);
         int maxi=1;
-        vector<int>next(n+1,0),curr(n+1,0);
         for(int idx=0;idx<n;idx++){
             for(int prev=0;prev<idx;prev++){
                 if(nums[idx]>nums[prev]){
