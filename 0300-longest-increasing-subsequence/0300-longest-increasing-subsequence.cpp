@@ -2,17 +2,17 @@ class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {
         int n=nums.size();
+        vector<int>dp(n,1);
+        int maxi=1;
         vector<int>next(n+1,0),curr(n+1,0);
-        for(int idx=n-1;idx>=0;idx--){
-            for(int prev=idx-1;prev>=-1;prev--){
-                int len=next[prev+1];
-                if(prev==-1||nums[idx]>nums[prev]){
-                    len=max(len,1+next[idx+1]);
+        for(int idx=0;idx<n;idx++){
+            for(int prev=0;prev<idx;prev++){
+                if(nums[idx]>nums[prev]){
+                    dp[idx]=max(1+dp[prev],dp[idx]);
                 }
-                curr[prev+1]=len;
             }
-            next=curr;
+            maxi=max(dp[idx],maxi);
         }
-        return next[0];
+        return maxi;
     }
 };
