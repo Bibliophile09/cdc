@@ -6,8 +6,8 @@ public:
         int maxi=1;
         for(int idx=0;idx<n;idx++){
             for(int prev=0;prev<idx;prev++){
-                if(nums[idx]>nums[prev]){
-                    dp[idx]=max(1+dp[prev],dp[idx]);
+                if(nums[idx]>nums[prev]&&(1+dp[prev]>dp[idx])){
+                    dp[idx]=(1+dp[prev]);
                 }
             }
             maxi=max(dp[idx],maxi);
