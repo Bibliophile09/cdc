@@ -1,17 +1,12 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-       
-        int cdt=0;
-        int votes=0;
-        for(int x: nums){
-            if(votes==0){
-                cdt=x;
-            }
-            if(x==cdt){
-                votes++;
-            }else votes--;
-        }
-        return cdt;
+       unordered_map<int, int> mp;
+for(int x : nums) {
+    mp[x]++; // Count store kar liya
+    if(mp[x] > nums.size() / 2) {
+        return x; // Jaise hi n/2 se bada hua, return kar do
+    }
+}return -1;
     }
 };
