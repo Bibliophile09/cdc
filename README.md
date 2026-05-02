@@ -111,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Shubhanjali1/cdc/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0994-rotting-oranges](https://github.com/Shubhanjali1/cdc/tree/main/0994-rotting-oranges/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Shubhanjali1/cdc/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0063-unique-paths-ii](https://github.com/Shubhanjali1/cdc/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0064-minimum-path-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [0994-rotting-oranges](https://github.com/Shubhanjali1/cdc/tree/main/0994-rotting-oranges/) | Medium |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -192,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Shubhanjali1/cdc/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/Shubhanjali1/cdc/tree/main/0547-number-of-provinces/) | Medium |
+| [0994-rotting-oranges](https://github.com/Shubhanjali1/cdc/tree/main/0994-rotting-oranges/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
