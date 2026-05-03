@@ -1,20 +1,11 @@
 class Solution {
 public:
-    bool bfs(int start, vector<vector<int>>&graph , vector<int>&vis){
-        queue<int>q;
-        q.push(start);
-        vis[start]=0;
-        while(!q.empty()){
-            int node=q.front();
-            q.pop();
-            for(auto it : graph[node]){
-                if(vis[it]==-1){
-                    vis[it]=!vis[node];
-                    q.push(it);
-                }else if(vis[it]==vis[node]){
-                    return false;
-                }
-            }
+    bool dfs(int node, int col, vector<vector<int>>& graph,vector<int>&vis){
+        vis[node]=col;
+        for(auto it: graph[node]){
+            if(vis[it]==-1){
+                if(dfs(it,!col,graph,vis)==false) return false;
+            }else if(vis[it]==col) return false;
         }
         return true;
     }
@@ -23,8 +14,7 @@ public:
         vector<int>vis(n,-1);
         for(int i=0;i<n;i++){
             if(vis[i]==-1){
-               if( bfs(i,graph,vis) ==false )
-               return false;;
+                if(dfs(i,0,graph,vis)==false) return false;
             }
         }
         return true;
