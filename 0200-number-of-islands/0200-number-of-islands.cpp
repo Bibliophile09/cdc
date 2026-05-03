@@ -1,3 +1,9 @@
+auto speedup = []() {
+    std::ios::sync_with_stdio(false);
+    cin.tie(NULL);
+    cout.tie(NULL);
+    return 0;
+}();
 class Solution {
 public:
     void bfs(int row,int col,vector<vector<int>>&vis,vector<vector<char>>& grid,queue<pair<int,int>>&q){
