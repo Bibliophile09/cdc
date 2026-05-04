@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Shubhanjali1/cdc/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/Shubhanjali1/cdc/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Shubhanjali1/cdc/tree/main/0070-climbing-stairs/) | Easy |
 | [0189-rotate-array](https://github.com/Shubhanjali1/cdc/tree/main/0189-rotate-array/) | Medium |
@@ -84,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Shubhanjali1/cdc/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Shubhanjali1/cdc/tree/main/0027-remove-element/) | Easy |
+| [0048-rotate-image](https://github.com/Shubhanjali1/cdc/tree/main/0048-rotate-image/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Shubhanjali1/cdc/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0064-minimum-path-sum/) | Medium |
 | [0075-sort-colors](https://github.com/Shubhanjali1/cdc/tree/main/0075-sort-colors/) | Medium |
@@ -169,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0048-rotate-image](https://github.com/Shubhanjali1/cdc/tree/main/0048-rotate-image/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Shubhanjali1/cdc/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0064-minimum-path-sum/) | Medium |
 | [0200-number-of-islands](https://github.com/Shubhanjali1/cdc/tree/main/0200-number-of-islands/) | Medium |
