@@ -1,3 +1,9 @@
+auto speedup = []() {
+    std::ios::sync_with_stdio(false);
+    cin.tie(NULL);
+    cout.tie(NULL);
+    return 0;
+}();
 class Solution {
 public:
     bool dfs(vector<vector<int>> &adj,vector<int>&vis,vector<int>&pathvis,int node,
