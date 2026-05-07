@@ -5,7 +5,7 @@ public:
         vector<vector<int>>distancemat(n,vector<int>(n,1e9));
         distancemat[0][0]={1};
         queue<pair<int,pair<int,int>>>q;
-        if(n==1&&grid[0][0]==0) return 1;
+        if(grid[0][0]==0&&grid[n-1][n-1]==0&&n==1) return 1;
         if(grid[0][0]==1||grid[n-1][n-1]==1) return -1;
         q.push({1,{0,0}});
         int dr[] = {-1, -1, -1, 0, 0, 1, 1, 1};
