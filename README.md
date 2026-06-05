@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Shubhanjali1/cdc/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhanjali1/cdc/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +124,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/Shubhanjali1/cdc/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhanjali1/cdc/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -224,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0044-wildcard-matching](https://github.com/Shubhanjali1/cdc/tree/main/0044-wildcard-matching/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shubhanjali1/cdc/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Shubhanjali1/cdc/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhanjali1/cdc/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
