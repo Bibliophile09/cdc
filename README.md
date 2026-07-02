@@ -79,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0115-distinct-subsequences](https://github.com/Shubhanjali1/cdc/tree/main/0115-distinct-subsequences/) | Hard |
 | [0127-word-ladder](https://github.com/Shubhanjali1/cdc/tree/main/0127-word-ladder/) | Hard |
 | [0344-reverse-string](https://github.com/Shubhanjali1/cdc/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shubhanjali1/cdc/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Shubhanjali1/cdc/tree/main/0541-reverse-string-ii/) | Easy |
 | [0583-delete-operation-for-two-strings](https://github.com/Shubhanjali1/cdc/tree/main/0583-delete-operation-for-two-strings/) | Medium |
@@ -141,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/Shubhanjali1/cdc/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Shubhanjali1/cdc/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Shubhanjali1/cdc/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/Shubhanjali1/cdc/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Shubhanjali1/cdc/tree/main/0541-reverse-string-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
