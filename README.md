@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/Shubhanjali1/cdc/tree/main/0076-minimum-window-substring/) | Hard |
 | [0115-distinct-subsequences](https://github.com/Shubhanjali1/cdc/tree/main/0115-distinct-subsequences/) | Hard |
 | [0127-word-ladder](https://github.com/Shubhanjali1/cdc/tree/main/0127-word-ladder/) | Hard |
+| [0151-reverse-words-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0344-reverse-string](https://github.com/Shubhanjali1/cdc/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shubhanjali1/cdc/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0516-longest-palindromic-subsequence/) | Medium |
@@ -138,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/Shubhanjali1/cdc/tree/main/0027-remove-element/) | Easy |
 | [0061-rotate-list](https://github.com/Shubhanjali1/cdc/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/Shubhanjali1/cdc/tree/main/0075-sort-colors/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0189-rotate-array](https://github.com/Shubhanjali1/cdc/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/Shubhanjali1/cdc/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Shubhanjali1/cdc/tree/main/0283-move-zeroes/) | Easy |
