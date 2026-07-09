@@ -4,7 +4,7 @@ public:
         int i=0;
         int slow=0;
         int fast=0;
-        while(slow<s.length()&&fast<=t.length()){
+        while(slow<s.length()&&fast<t.length()){
             if(s[slow]==t[fast]){
                 slow++;
             }
