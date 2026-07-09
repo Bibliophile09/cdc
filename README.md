@@ -179,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Shubhanjali1/cdc/tree/main/0443-string-compression/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Shubhanjali1/cdc/tree/main/0541-reverse-string-ii/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Shubhanjali1/cdc/tree/main/0881-boats-to-save-people/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Shubhanjali1/cdc/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -333,6 +334,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/Shubhanjali1/cdc/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Shubhanjali1/cdc/tree/main/0141-linked-list-cycle/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
