@@ -1,23 +1,21 @@
 class Solution {
 public:
-    int total_sum(int n){
-        int sum=0;
+    int get(int n){
+        int totalsum=0;
         while(n>0){
             int d=n%10;
-            sum+=d*d;
+            totalsum+=d*d;
             n/=10;
         }
-        return sum;
+        return totalsum;
     }
     bool isHappy(int n) {
-        unordered_set<int>s;
-        while(n!=1){
-            if(s.count(n)){
-            return false;
+        int slow=n;
+        int fast=get(n);
+        while(slow!=fast){
+            slow=get(slow);
+            fast=get(get(fast));
         }
-        s.insert(n);
-        n=total_sum(n);
-        }
-        return true;
+        return slow==1;
     }
 };
