@@ -50,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1301-number-of-paths-with-max-score](https://github.com/Shubhanjali1/cdc/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Shubhanjali1/cdc/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Shubhanjali1/cdc/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhanjali1/cdc/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Recursion
@@ -156,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shubhanjali1/cdc/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Shubhanjali1/cdc/tree/main/3620-network-recovery-pathways/) | Hard |
 | [3904-smallest-stable-index-ii](https://github.com/Shubhanjali1/cdc/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhanjali1/cdc/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -192,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2337-move-pieces-to-obtain-a-string/) | Medium |
 | [2938-separate-black-and-white-balls](https://github.com/Shubhanjali1/cdc/tree/main/2938-separate-black-and-white-balls/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0300-longest-increasing-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shubhanjali1/cdc/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Shubhanjali1/cdc/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -208,6 +212,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0136-single-number](https://github.com/Shubhanjali1/cdc/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Shubhanjali1/cdc/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -223,6 +228,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0905-sort-array-by-parity](https://github.com/Shubhanjali1/cdc/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/Shubhanjali1/cdc/tree/main/1288-remove-covered-intervals/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -301,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Shubhanjali1/cdc/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Shubhanjali1/cdc/tree/main/0881-boats-to-save-people/) | Medium |
 | [2938-separate-black-and-white-balls](https://github.com/Shubhanjali1/cdc/tree/main/2938-separate-black-and-white-balls/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shubhanjali1/cdc/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -330,6 +337,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shubhanjali1/cdc/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shubhanjali1/cdc/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
+| [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/Shubhanjali1/cdc/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
