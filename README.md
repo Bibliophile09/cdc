@@ -283,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0127-word-ladder](https://github.com/Shubhanjali1/cdc/tree/main/0127-word-ladder/) | Hard |
 | [0200-number-of-islands](https://github.com/Shubhanjali1/cdc/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Shubhanjali1/cdc/tree/main/0207-course-schedule/) | Medium |
@@ -312,6 +313,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/Shubhanjali1/cdc/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Shubhanjali1/cdc/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/Shubhanjali1/cdc/tree/main/0547-number-of-provinces/) | Medium |
@@ -363,4 +365,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2390-removing-stars-from-a-string/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 <!---LeetCode Topics End-->
