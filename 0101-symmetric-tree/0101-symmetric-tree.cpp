@@ -11,13 +11,13 @@
  */
 class Solution {
 public:
-    bool isSymmetric(TreeNode* root) {
-        return sym(root->left,root->right) ;
+    bool ismirror(TreeNode* t1, TreeNode* t2){
+        if(t1==nullptr&&t2==nullptr) return true;
+        if(t1==nullptr||t2==nullptr) return false;
+        return (t1->val==t2->val)&& ismirror(t1->left,t2->right)&& ismirror(t1->right,t2->left);
     }
-    bool sym(TreeNode* left,TreeNode* right){
-        if((left==nullptr)||(right==nullptr)) 
-        return left==right;
-        else if(left->val!=right->val) return false;
-        return sym(left->left,right->right)&& sym(left->right,right->left);
+    bool isSymmetric(TreeNode* root) {
+        if(root==nullptr) return true;
+        return ismirror(root->left,root->right);
     }
 };
