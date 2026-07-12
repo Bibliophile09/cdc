@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/Shubhanjali1/cdc/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1331-rank-transform-of-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shubhanjali1/cdc/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## String
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/Shubhanjali1/cdc/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/Shubhanjali1/cdc/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/Shubhanjali1/cdc/tree/main/1301-number-of-paths-with-max-score/) | Hard |
+| [1331-rank-transform-of-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Shubhanjali1/cdc/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -228,6 +230,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0905-sort-array-by-parity](https://github.com/Shubhanjali1/cdc/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/Shubhanjali1/cdc/tree/main/1288-remove-covered-intervals/) | Medium |
+| [1331-rank-transform-of-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shubhanjali1/cdc/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
