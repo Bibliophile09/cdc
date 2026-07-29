@@ -12,7 +12,7 @@
 class Solution {
 public:
     void dfs(TreeNode* root,vector<int>&ans){
-        if(root==nullptr) return;
+        if(root==nullptr) return ;
         dfs(root->left,ans);
         ans.push_back(root->val);
         dfs(root->right,ans);
