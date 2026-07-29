@@ -365,6 +365,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Shubhanjali1/cdc/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0200-number-of-islands](https://github.com/Shubhanjali1/cdc/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/Shubhanjali1/cdc/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0226-invert-binary-tree/) | Easy |
@@ -419,6 +420,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -429,6 +431,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Shubhanjali1/cdc/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0226-invert-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -437,6 +440,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Shubhanjali1/cdc/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0226-invert-binary-tree/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
