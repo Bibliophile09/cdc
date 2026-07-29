@@ -361,6 +361,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Shubhanjali1/cdc/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -416,6 +417,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
@@ -423,6 +425,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Shubhanjali1/cdc/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -430,6 +433,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/Shubhanjali1/cdc/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/Shubhanjali1/cdc/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
