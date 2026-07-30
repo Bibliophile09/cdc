@@ -176,6 +176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Shubhanjali1/cdc/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shubhanjali1/cdc/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shubhanjali1/cdc/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Shubhanjali1/cdc/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
@@ -232,6 +233,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/Shubhanjali1/cdc/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shubhanjali1/cdc/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Shubhanjali1/cdc/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shubhanjali1/cdc/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
@@ -305,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/Shubhanjali1/cdc/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Shubhanjali1/cdc/tree/main/1260-shift-2d-grid/) | Easy |
 | [1301-number-of-paths-with-max-score](https://github.com/Shubhanjali1/cdc/tree/main/1301-number-of-paths-with-max-score/) | Hard |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/Shubhanjali1/cdc/tree/main/3418-maximum-amount-of-money-robot-can-earn/) | Medium |
 ## Sliding Window
@@ -321,6 +324,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/Shubhanjali1/cdc/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Monotonic Queue
@@ -347,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1091-shortest-path-in-binary-matrix](https://github.com/Shubhanjali1/cdc/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shubhanjali1/cdc/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Shubhanjali1/cdc/tree/main/2685-count-the-number-of-complete-components/) | Medium |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -389,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0785-is-graph-bipartite](https://github.com/Shubhanjali1/cdc/tree/main/0785-is-graph-bipartite/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Shubhanjali1/cdc/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Shubhanjali1/cdc/tree/main/2685-count-the-number-of-complete-components/) | Medium |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/Shubhanjali1/cdc/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shubhanjali1/cdc/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
