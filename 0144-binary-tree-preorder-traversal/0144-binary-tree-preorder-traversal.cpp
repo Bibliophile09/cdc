@@ -17,11 +17,11 @@ public:
         if(root==nullptr) return ans;
         st.push(root);
         while(!st.empty()){
-            root=st.top();
+            TreeNode* x= st.top();
             st.pop();
-            ans.push_back(root->val);
-            if(root->right) st.push(root->right);
-            if(root->left) st.push(root->left);
+            ans.push_back(x->val);
+            if(x->right)st.push(x->right);
+            if(x->left) st.push(x->left);
         }
         return ans;
     }
