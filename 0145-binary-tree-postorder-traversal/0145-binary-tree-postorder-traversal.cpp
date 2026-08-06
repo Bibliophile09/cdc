@@ -12,23 +12,22 @@
 class Solution {
 public:
     vector<int> postorderTraversal(TreeNode* root) {
+        vector<int>ans;
+        if(root==nullptr) return ans;
         stack<TreeNode*>st1;
         stack<TreeNode*>st2;
         st1.push(root);
-        vector<int>result;
-        if(root==nullptr) return result;
         while(!st1.empty()){
-            root=st1.top();
+            TreeNode* node=st1.top();
             st1.pop();
-            st2.push(root);
-            if(root->left) st1.push(root->left);
-            if(root->right) st1.push(root->right);
+            st2.push(node);
+            if(node->left) st1.push(node->left);
+            if(node->right) st1.push(node->right);
         }
         while(!st2.empty()){
-            root=st2.top();
+            ans.push_back(st2.top()->val);
             st2.pop();
-            result.push_back(root->val);
         }
-        return result;
+        return ans;
     }
 };
