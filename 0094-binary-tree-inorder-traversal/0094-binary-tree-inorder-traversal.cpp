@@ -12,19 +12,20 @@
 class Solution {
 public:
     vector<int> inorderTraversal(TreeNode* root) {
-        stack<TreeNode*>st;
         vector<int>ans;
-        TreeNode* node = root;
-        while(true){
-            if(node!=nullptr) {
-                st.push(node);
-                node=node->left;
-            }else{
-                if(st.empty()) break;
-                node=st.top();
+        if(root==nullptr) return ans;
+        stack<TreeNode*>st;
+        TreeNode* curr=root;
+        while(curr!=nullptr||!st.empty()){
+            if(curr!=nullptr) {
+                st.push(curr);
+                curr=curr->left;
+            }
+            else{
+                curr=st.top();
                 st.pop();
-                ans.push_back(node->val);
-                node=node->right;
+                ans.push_back(curr->val);
+                curr=curr->right;
             }
         }
         return ans;
