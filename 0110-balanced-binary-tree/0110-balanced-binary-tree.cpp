@@ -19,8 +19,9 @@ public:
         return 1+max(lh,rh);
     }
     bool isBalanced(TreeNode* root) {
-        if(dfs(root)==-1) return false;
-        else return true;
+        /*if(dfs(root)==-1) return false;
+        else return true;*/
+        return dfs(root)!=-1;
     
     }
 };
