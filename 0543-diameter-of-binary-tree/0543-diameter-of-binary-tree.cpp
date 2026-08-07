@@ -11,16 +11,16 @@
  */
 class Solution {
 public:
-    int getheight(TreeNode* root,int &diameter){
-        if(root==nullptr) return 0;
-        int lh=getheight(root->left,diameter);
-        int rh=getheight(root->right,diameter);
+    int dfs(TreeNode* root,int &diameter){
+        if(!root) return 0;
+        int lh=dfs(root->left,diameter);
+        int rh=dfs(root->right,diameter);
         diameter=max(diameter,lh+rh);
         return 1+max(lh,rh);
     }
     int diameterOfBinaryTree(TreeNode* root) {
         int diameter=0;
-        getheight(root,diameter);
+        dfs(root,diameter);
         return diameter;
     }
 };
