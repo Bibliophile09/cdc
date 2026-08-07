@@ -11,19 +11,16 @@
  */
 class Solution {
 public:
-    int getheight(TreeNode* root){
+    int dfs(TreeNode* root){
         if(root==nullptr) return 0;
-        int lh=getheight(root->left);
-        int rh=getheight(root->right);
+        int lh=dfs(root->left);
+        int rh=dfs(root->right);
+        if(lh==-1||rh==-1||abs(lh-rh)>1) return -1;
         return 1+max(lh,rh);
     }
     bool isBalanced(TreeNode* root) {
-        if(root==nullptr) return true;
-        int lh=getheight(root->left);
-        int rh=getheight(root->right);
-        if(lh==-1)return false;
-        if(rh==-1)return false;
-        if(abs(rh-lh)>1) return false;
-        return true;
+        if(dfs(root)==-1) return false;
+        else return true;
+    
     }
 };
