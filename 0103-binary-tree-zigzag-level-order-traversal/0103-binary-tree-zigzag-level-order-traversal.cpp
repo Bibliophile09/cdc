@@ -16,7 +16,7 @@ public:
         if(root==nullptr) return ans;
         queue<TreeNode*>q;
         q.push(root);
-        int k =1;
+        bool lr=true;
         while(!q.empty()){
             int n=q.size();
             vector<int>level;
@@ -28,12 +28,10 @@ public:
                 if(curr->right) q.push(curr->right);
 
             }
-            if(k==0){
+            if(!lr){
                 reverse(level.begin(),level.end());
-                k=1;
-            }else{
-                k=0;
             }
+            lr=!lr;
             ans.push_back(level);
         }
         return ans;
