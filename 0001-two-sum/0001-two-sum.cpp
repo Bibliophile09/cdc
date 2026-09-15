@@ -1,14 +1,20 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        // Time: O(N^2)
-        int n=nums.size();
-for (int i = 0; i < n; i++) {
-    for (int j = i + 1; j < n; j++) {
-        if (nums[i] + nums[j] == target) {
-            return {i, j};
+        unordered_map<int, int> mp; // number -> index
+        
+        for (int i = 0; i < nums.size(); i++) {
+            int complement = target - nums[i];
+            
+            // Partner check
+            if (mp.find(complement) != mp.end()) {
+                return {mp[complement], i};
+            }
+            
+            // Store current number with its index
+            mp[nums[i]] = i;
         }
+        
+        return {};
     }
-}
-  return{};  } 
 };
