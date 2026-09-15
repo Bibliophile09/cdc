@@ -86,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0141-linked-list-cycle](https://github.com/Shubhanjali1/cdc/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/Shubhanjali1/cdc/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/Shubhanjali1/cdc/tree/main/0202-happy-number/) | Easy |
+| [0217-contains-duplicate](https://github.com/Shubhanjali1/cdc/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/Shubhanjali1/cdc/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/Shubhanjali1/cdc/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/Shubhanjali1/cdc/tree/main/0213-house-robber-ii/) | Medium |
+| [0217-contains-duplicate](https://github.com/Shubhanjali1/cdc/tree/main/0217-contains-duplicate/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Shubhanjali1/cdc/tree/main/0283-move-zeroes/) | Easy |
@@ -263,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0018-4sum](https://github.com/Shubhanjali1/cdc/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/Shubhanjali1/cdc/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/Shubhanjali1/cdc/tree/main/0169-majority-element/) | Easy |
+| [0217-contains-duplicate](https://github.com/Shubhanjali1/cdc/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/Shubhanjali1/cdc/tree/main/0368-largest-divisible-subset/) | Medium |
