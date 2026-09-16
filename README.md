@@ -156,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/Shubhanjali1/cdc/tree/main/0200-number-of-islands/) | Medium |
 | [0213-house-robber-ii](https://github.com/Shubhanjali1/cdc/tree/main/0213-house-robber-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Shubhanjali1/cdc/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/Shubhanjali1/cdc/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Shubhanjali1/cdc/tree/main/0283-move-zeroes/) | Easy |
@@ -507,6 +508,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/Shubhanjali1/cdc/tree/main/0238-product-of-array-except-self/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shubhanjali1/cdc/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
