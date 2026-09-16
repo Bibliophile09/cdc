@@ -11,11 +11,9 @@ public:
             }else if(k>target){
                 r--;
             }else{
-                res.push_back(l+1);
-                res.push_back(r+1);
-                break;
+                return{l+1,r+1};
             }
         }
-        return res;
+        return {};
     }
 };
