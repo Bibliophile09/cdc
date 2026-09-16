@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Shubhanjali1/cdc/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/Shubhanjali1/cdc/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Shubhanjali1/cdc/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Shubhanjali1/cdc/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Shubhanjali1/cdc/tree/main/0018-4sum/) | Medium |
@@ -208,6 +209,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Shubhanjali1/cdc/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Shubhanjali1/cdc/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Shubhanjali1/cdc/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Shubhanjali1/cdc/tree/main/0018-4sum/) | Medium |
@@ -387,6 +389,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Shubhanjali1/cdc/tree/main/0011-container-with-most-water/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shubhanjali1/cdc/tree/main/0044-wildcard-matching/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shubhanjali1/cdc/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Shubhanjali1/cdc/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
