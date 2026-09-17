@@ -1,12 +1,18 @@
 class Solution {
 public:
     int maxProfit(vector<int>& prices) {
-        int mini=prices[0];
-        int maxpro=0;
-        for(int i=1;i<prices.size();i++){
-            maxpro=max(maxpro,prices[i]-mini);
-            mini=min(mini,prices[i]);
+       int l=0;
+        int r=1;
+        int maxprofit=0;
+        while(r<prices.size()){
+            if(prices[l]<prices[r]){//min selling price ki baari
+                int profit=prices[r]-prices[l];
+                maxprofit=max(maxprofit,profit);
+            }else{
+                l=r;//min buying price
+            }
+            r++;
         }
-        return maxpro;
+        return maxprofit;
     }
 };
