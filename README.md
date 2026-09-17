@@ -82,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Shubhanjali1/cdc/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shubhanjali1/cdc/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0049-group-anagrams](https://github.com/Shubhanjali1/cdc/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Shubhanjali1/cdc/tree/main/0076-minimum-window-substring/) | Hard |
 | [0127-word-ladder](https://github.com/Shubhanjali1/cdc/tree/main/0127-word-ladder/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Shubhanjali1/cdc/tree/main/0141-linked-list-cycle/) | Easy |
@@ -105,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shubhanjali1/cdc/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Shubhanjali1/cdc/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shubhanjali1/cdc/tree/main/0044-wildcard-matching/) | Hard |
+| [0049-group-anagrams](https://github.com/Shubhanjali1/cdc/tree/main/0049-group-anagrams/) | Medium |
 | [0072-edit-distance](https://github.com/Shubhanjali1/cdc/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Shubhanjali1/cdc/tree/main/0076-minimum-window-substring/) | Hard |
 | [0115-distinct-subsequences](https://github.com/Shubhanjali1/cdc/tree/main/0115-distinct-subsequences/) | Hard |
@@ -143,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Shubhanjali1/cdc/tree/main/0027-remove-element/) | Easy |
 | [0048-rotate-image](https://github.com/Shubhanjali1/cdc/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/Shubhanjali1/cdc/tree/main/0049-group-anagrams/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Shubhanjali1/cdc/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0064-minimum-path-sum/) | Medium |
 | [0075-sort-colors](https://github.com/Shubhanjali1/cdc/tree/main/0075-sort-colors/) | Medium |
@@ -274,6 +277,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/Shubhanjali1/cdc/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Shubhanjali1/cdc/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Shubhanjali1/cdc/tree/main/0018-4sum/) | Medium |
+| [0049-group-anagrams](https://github.com/Shubhanjali1/cdc/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/Shubhanjali1/cdc/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/Shubhanjali1/cdc/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Shubhanjali1/cdc/tree/main/0217-contains-duplicate/) | Easy |
