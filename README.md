@@ -109,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shubhanjali1/cdc/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Shubhanjali1/cdc/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0020-valid-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/0020-valid-parentheses/) | Easy |
 | [0044-wildcard-matching](https://github.com/Shubhanjali1/cdc/tree/main/0044-wildcard-matching/) | Hard |
 | [0049-group-anagrams](https://github.com/Shubhanjali1/cdc/tree/main/0049-group-anagrams/) | Medium |
 | [0072-edit-distance](https://github.com/Shubhanjali1/cdc/tree/main/0072-edit-distance/) | Medium |
@@ -486,6 +487,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Shubhanjali1/cdc/tree/main/0042-trapping-rain-water/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -574,4 +576,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Shubhanjali1/cdc/tree/main/0042-trapping-rain-water/) | Hard |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
