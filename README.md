@@ -95,6 +95,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/Shubhanjali1/cdc/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Shubhanjali1/cdc/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0424-longest-repeating-character-replacement](https://github.com/Shubhanjali1/cdc/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -119,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/Shubhanjali1/cdc/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Shubhanjali1/cdc/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0392-is-subsequence/) | Easy |
+| [0424-longest-repeating-character-replacement](https://github.com/Shubhanjali1/cdc/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0443-string-compression](https://github.com/Shubhanjali1/cdc/tree/main/0443-string-compression/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Shubhanjali1/cdc/tree/main/0541-reverse-string-ii/) | Easy |
@@ -352,6 +354,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shubhanjali1/cdc/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Shubhanjali1/cdc/tree/main/0076-minimum-window-substring/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0424-longest-repeating-character-replacement](https://github.com/Shubhanjali1/cdc/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
