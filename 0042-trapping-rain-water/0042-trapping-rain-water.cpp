@@ -1,26 +1,13 @@
 class Solution {
 public:
-   
     //total water is trapped into the bars
-    int trap(vector<int>& height) {
-        int n=height.size();
-        vector<int>leftm(n);
-        vector<int>rightm(n);
-        int mlm=leftm[0];
-        int mrm=rightm[0];
-        for(int i=0;i<height.size();i++){
-            mlm=max(height[i],mlm);
-            leftm[i]=mlm;
+    int trap(vector<int>& h) {
+        int l=0,r=h.size()-1,lmax=INT_MIN,rmax=INT_MIN,ans=0;
+        while(l<r){
+            lmax=max(lmax,h[l]);
+            rmax=max(rmax,h[r]);
+            ans+=(lmax<rmax)?lmax-h[l++]:rmax-h[r--];
         }
-        for(int i=n-1;i>=0;i--){
-            mrm=max(height[i],mrm);
-            rightm[i]=mrm;
-        }
-        int res=0;
-        for(int i=0;i<height.size();i++){
-            res+=(min(leftm[i],rightm[i])-height[i]);
-        }
-        return res;
+        return ans;
     }
-       
 };
