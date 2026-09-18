@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/Shubhanjali1/cdc/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Shubhanjali1/cdc/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhanjali1/cdc/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0567-permutation-in-string](https://github.com/Shubhanjali1/cdc/tree/main/0567-permutation-in-string/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -124,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0443-string-compression](https://github.com/Shubhanjali1/cdc/tree/main/0443-string-compression/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Shubhanjali1/cdc/tree/main/0541-reverse-string-ii/) | Easy |
+| [0567-permutation-in-string](https://github.com/Shubhanjali1/cdc/tree/main/0567-permutation-in-string/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/Shubhanjali1/cdc/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -244,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Shubhanjali1/cdc/tree/main/0443-string-compression/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Shubhanjali1/cdc/tree/main/0541-reverse-string-ii/) | Easy |
+| [0567-permutation-in-string](https://github.com/Shubhanjali1/cdc/tree/main/0567-permutation-in-string/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0881-boats-to-save-people](https://github.com/Shubhanjali1/cdc/tree/main/0881-boats-to-save-people/) | Medium |
@@ -355,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/Shubhanjali1/cdc/tree/main/0076-minimum-window-substring/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/Shubhanjali1/cdc/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhanjali1/cdc/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0567-permutation-in-string](https://github.com/Shubhanjali1/cdc/tree/main/0567-permutation-in-string/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
