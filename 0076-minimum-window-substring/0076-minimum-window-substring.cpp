@@ -1,31 +1,31 @@
 class Solution {
 public:
     string minWindow(string s, string t) {
+        int l1=s.length();
+        int l2=t.length();
+        int have=0;
         int l=0;
-        int r=0;
-        int min_len=INT_MAX;
-        int s_idx=-1;
-        int hash[256]={0};
-        int n=s.length();
-        int m=t.length();
-        int cnt=0;
-        for(int i=0;i<m;i++){
-            hash[t[i]]++;
+        int start=-1;
+        int minlen=INT_MAX;
+        unordered_map<char,int>mp1;
+        unordered_map<char,int>mp2;
+        for(char c:t){
+            mp2[c]++;
         }
-    while(r<n){
-        if(hash[s[r]]>0) cnt++;
-        hash[s[r]]--;
-        while(cnt==m){
-            if(r-l+1<min_len){
-                min_len=r-l+1;
-                s_idx=l;
+        int need=mp2.size();
+        for(int r=0;r<l1;r++){
+            mp1[s[r]]++;
+            if(mp2.count(s[r])&&mp1[s[r]]==mp2[s[r]]) have++;
+            while(have==need){
+                if((r-l+1)<minlen){
+                    minlen=r-l+1;
+                    start=l;
+                }
+                mp1[s[l]]--;
+                if(mp2.count(s[l])&&mp1[s[l]]<mp2[s[l]]) have--;
+                l++;
             }
-            hash[s[l]]++;
-            if(hash[s[l]]>0) cnt--;
-            l++;
         }
-        r++;
-    }   
-    return s_idx==-1?"":s.substr(s_idx,min_len);
+        return (start==-1)?"":s.substr(start,minlen);
     }
 };
