@@ -14,7 +14,7 @@ public:
         int n=isConnected.size();
         vector<int>vis(n,0);
         for(int i=0;i<n;i++){
-                if(!vis[i]&&(isConnected[i][i]==1)){
+                if(!vis[i]){
                     cnt++;
                     dfs(i,isConnected,vis);
                 }
