@@ -1,25 +1,26 @@
 class Solution {
 public:
-    void dfs(int row, int col, vector<vector<int>>&image, int color,int initial_color,vector<vector<int>>&result){
-        result[row][col]=color;
-        int n=image.size();
-        int m=image[0].size();
-        int delrow[4]={-1,0,1,0};
-        int delcol[4]={0,1,0,-1};
-        for(int i=0;i<4;i++){
-            int nrow=row+delrow[i];
-            int ncol=col+delcol[i];
-            if((nrow>=0&&nrow<n)&&(ncol>=0&&ncol<m)&&(image[nrow][ncol]==initial_color)&&(result[nrow][ncol]!=color)){
-                dfs(nrow,ncol,image,color,initial_color,result);
-            }
+    void dfs(int i,int j, vector<vector<int>>& grid,int color, int oldcolor){
+        grid[i][j]=color;
+        int n=grid.size();
+        int m=grid[0].size();
+        int dr[] = {-1, 0, 1, 0};
+        int dc[] = {0, 1, 0, -1};
+        for(int k=0;k<4;k++){
+            int nrow=i+dr[k];
+            int ncol=j+dc[k];
+            if((nrow>=0&&nrow<n)&&(ncol>=0&&ncol<m)&&(grid[nrow][ncol]==oldcolor)){   
+                        grid[nrow][ncol]= color;
+                        dfs(nrow,ncol,grid,color,oldcolor);
+                    }
         }
-
     }
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
-        int initial_color=image[sr][sc];
-        vector<vector<int>>result=image;
-        if(initial_color==color) return result;
-        dfs(sr,sc,image,color,initial_color,result);
-        return result;
+        int n=image.size();
+        int m=image[0].size();
+        int oldcolor=image[sr][sc];
+        if(oldcolor==color) return image;
+        dfs(sr,sc,image,color,oldcolor);
+        return image;
     }
 };
