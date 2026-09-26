@@ -5,6 +5,9 @@ public:
         q.push({beginWord,1});
         unordered_set<string>st(wordList.begin(),wordList.end());
         st.erase(beginWord);
+        if (st.find(endWord) == st.end()) {
+            return 0;
+        }
         while(!q.empty()){
             string word=q.front().first;
             int steps=q.front().second;
