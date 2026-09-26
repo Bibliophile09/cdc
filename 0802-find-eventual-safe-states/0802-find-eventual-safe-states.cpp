@@ -8,11 +8,9 @@ public:
         for(auto it: adj[node]){
             if(!vis[it]){
                 if(dfs(adj,vis,pathvis,it,check)==true) {
-                    check[node]=0;
                     return true;
                 }
             }else if(vis[it]==pathvis[it]==1){
-                check[node]=0;
                 return true;
             }
         }
