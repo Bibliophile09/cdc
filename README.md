@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/Shubhanjali1/cdc/tree/main/0002-add-two-numbers/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shubhanjali1/cdc/tree/main/0044-wildcard-matching/) | Hard |
 | [0050-powx-n](https://github.com/Shubhanjali1/cdc/tree/main/0050-powx-n/) | Medium |
+| [0206-reverse-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0206-reverse-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/Shubhanjali1/cdc/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -498,6 +499,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/Shubhanjali1/cdc/tree/main/0002-add-two-numbers/) | Medium |
 | [0061-rotate-list](https://github.com/Shubhanjali1/cdc/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Shubhanjali1/cdc/tree/main/0141-linked-list-cycle/) | Easy |
+| [0206-reverse-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Shortest Path
