@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Shubhanjali1/cdc/tree/main/0002-add-two-numbers/) | Medium |
 | [0048-rotate-image](https://github.com/Shubhanjali1/cdc/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/Shubhanjali1/cdc/tree/main/0050-powx-n/) | Medium |
 | [0062-unique-paths](https://github.com/Shubhanjali1/cdc/tree/main/0062-unique-paths/) | Medium |
@@ -71,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Shubhanjali1/cdc/tree/main/0002-add-two-numbers/) | Medium |
 | [0044-wildcard-matching](https://github.com/Shubhanjali1/cdc/tree/main/0044-wildcard-matching/) | Hard |
 | [0050-powx-n](https://github.com/Shubhanjali1/cdc/tree/main/0050-powx-n/) | Medium |
 | [0509-fibonacci-number](https://github.com/Shubhanjali1/cdc/tree/main/0509-fibonacci-number/) | Easy |
@@ -493,6 +495,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Shubhanjali1/cdc/tree/main/0002-add-two-numbers/) | Medium |
 | [0061-rotate-list](https://github.com/Shubhanjali1/cdc/tree/main/0061-rotate-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Shubhanjali1/cdc/tree/main/0141-linked-list-cycle/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0876-middle-of-the-linked-list/) | Easy |
