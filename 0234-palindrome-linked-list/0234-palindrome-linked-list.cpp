@@ -36,13 +36,12 @@ public:
         ListNode* second=new_head;
         while(second){
             if(first->val!=second->val) {
-                //reverse_l(new_head);
+                slow->next = reverse_l(new_head);
                 return false;
             }
             first=first->next;
             second=second->next;
         }
-        //reverse_l(new_head);
         return true;
     }
 };
