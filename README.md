@@ -104,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0424-longest-repeating-character-replacement](https://github.com/Shubhanjali1/cdc/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/Shubhanjali1/cdc/tree/main/0567-permutation-in-string/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shubhanjali1/cdc/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/Shubhanjali1/cdc/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/Shubhanjali1/cdc/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shubhanjali1/cdc/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
@@ -204,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0931-minimum-falling-path-sum](https://github.com/Shubhanjali1/cdc/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Shubhanjali1/cdc/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0994-rotting-oranges](https://github.com/Shubhanjali1/cdc/tree/main/0994-rotting-oranges/) | Medium |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/Shubhanjali1/cdc/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Shubhanjali1/cdc/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Shubhanjali1/cdc/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1260-shift-2d-grid](https://github.com/Shubhanjali1/cdc/tree/main/1260-shift-2d-grid/) | Easy |
@@ -332,6 +334,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Shubhanjali1/cdc/tree/main/0169-majority-element/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Shubhanjali1/cdc/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/Shubhanjali1/cdc/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Shubhanjali1/cdc/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Shubhanjali1/cdc/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 ## Simulation
