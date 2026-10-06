@@ -140,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1143-longest-common-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Shubhanjali1/cdc/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Shubhanjali1/cdc/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2337-move-pieces-to-obtain-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2337-move-pieces-to-obtain-a-string/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -531,6 +532,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -619,6 +621,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/0020-valid-parentheses/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
