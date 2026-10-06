@@ -136,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0567-permutation-in-string](https://github.com/Shubhanjali1/cdc/tree/main/0567-permutation-in-string/) | Medium |
 | [0583-delete-operation-for-two-strings](https://github.com/Shubhanjali1/cdc/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Shubhanjali1/cdc/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Shubhanjali1/cdc/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
@@ -528,6 +529,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0145-binary-tree-postorder-traversal](https://github.com/Shubhanjali1/cdc/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Shubhanjali1/cdc/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Shubhanjali1/cdc/tree/main/0844-backspace-string-compare/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1598-crawler-log-folder](https://github.com/Shubhanjali1/cdc/tree/main/1598-crawler-log-folder/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shubhanjali1/cdc/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Tree
@@ -616,6 +618,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/0020-valid-parentheses/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/Shubhanjali1/cdc/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
